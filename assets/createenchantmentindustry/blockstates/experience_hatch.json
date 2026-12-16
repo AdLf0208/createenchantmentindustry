@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "facing=down": { "model": "createenchantmentindustry:block/experience_hatch", "x": 180 },
+    "facing=up": { "model": "createenchantmentindustry:block/experience_hatch" },
+    "facing=north": { "model": "createenchantmentindustry:block/experience_hatch", "x": 90 },
+    "facing=south": { "model": "createenchantmentindustry:block/experience_hatch", "x": 90, "y": 180 },
+    "facing=west": { "model": "createenchantmentindustry:block/experience_hatch", "x": 90, "y": 270 },
+    "facing=east": { "model": "createenchantmentindustry:block/experience_hatch", "x": 90, "y": 90 },
+    "": { "model": "createenchantmentindustry:block/experience_hatch" }
+  }
+}

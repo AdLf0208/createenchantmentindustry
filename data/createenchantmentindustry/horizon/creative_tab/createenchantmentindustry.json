@@ -1,0 +1,5 @@
+{
+  "icon": "createenchantmentindustry:experience_hatch",
+  "items": [ "createenchantmentindustry:experience_hatch" ],
+  "title": "itemGroup.createenchantmentindustry.main"
+}
