@@ -1,5 +1,14 @@
 {
   "icon": "createenchantmentindustry:experience_hatch",
-  "items": [ "createenchantmentindustry:experience_hatch" ],
+  "items": [
+    "createenchantmentindustry:experience_hatch",
+    "createenchantmentindustry:super_experience_block",
+    "createenchantmentindustry:super_experience_nugget",
+    "createenchantmentindustry:experience_lantern",
+    "createenchantmentindustry:ender_woven_bag",
+    "createenchantmentindustry:experience_cake",
+    "createenchantmentindustry:experience_cake_slice",
+    "createenchantmentindustry:experience_cake_base"
+  ],
   "title": "itemGroup.createenchantmentindustry.main"
 }

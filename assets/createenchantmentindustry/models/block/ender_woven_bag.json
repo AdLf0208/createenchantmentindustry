@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "createenchantmentindustry:block/ender_woven_bag_side",
+    "up": "createenchantmentindustry:block/ender_woven_bag_side",
+    "down": "createenchantmentindustry:block/ender_woven_bag_side",
+    "north": "createenchantmentindustry:block/ender_woven_bag_side",
+    "south": "createenchantmentindustry:block/ender_woven_bag_side",
+    "west": "createenchantmentindustry:block/ender_woven_bag_side",
+    "east": "createenchantmentindustry:block/ender_woven_bag_side"
+  }
+}

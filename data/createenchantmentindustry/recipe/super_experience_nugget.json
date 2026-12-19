@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ "createenchantmentindustry:super_experience_block" ],
+  "result": { "count": 9, "id": "createenchantmentindustry:super_experience_nugget" }
+}

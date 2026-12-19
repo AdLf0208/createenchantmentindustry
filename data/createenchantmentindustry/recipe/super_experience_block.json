@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "n": "createenchantmentindustry:super_experience_nugget"
+  },
+  "pattern": [ "nnn", "nnn", "nnn" ],
+  "result": { "count": 1, "id": "createenchantmentindustry:super_experience_block" }
+}

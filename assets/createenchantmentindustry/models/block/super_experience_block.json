@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "createenchantmentindustry:block/super_experience_block",
+    "up": "createenchantmentindustry:block/super_experience_block",
+    "down": "createenchantmentindustry:block/super_experience_block",
+    "north": "createenchantmentindustry:block/super_experience_block",
+    "south": "createenchantmentindustry:block/super_experience_block",
+    "west": "createenchantmentindustry:block/super_experience_block",
+    "east": "createenchantmentindustry:block/super_experience_block"
+  }
+}

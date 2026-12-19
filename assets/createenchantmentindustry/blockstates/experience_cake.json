@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=1": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=2": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=3": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=4": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=5": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "bites=6": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    },
+    "": {
+      "model": "createenchantmentindustry:block/experience_cake"
+    }
+  }
+}

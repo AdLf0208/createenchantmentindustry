@@ -1,6 +1,6 @@
 id = "createenchantmentindustry"
 name = "Create: Enchantment Industry"
-version = "0.1.0"
+version = "0.1.4"
 description = """Create: Enchantment Industry for Horizon — a clean-room rewrite. First slice:
 the Experience Hatch deposit/withdraw core (right-click stores the player's
 whole experience balance, sneak-right-click retrieves it). All textures,
