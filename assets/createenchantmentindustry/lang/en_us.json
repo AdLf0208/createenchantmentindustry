@@ -1,4 +1,11 @@
 {
   "block.createenchantmentindustry.experience_hatch": "Experience Hatch",
-  "itemGroup.createenchantmentindustry.main": "Create: Enchantment Industry"
+  "itemGroup.createenchantmentindustry.main": "Create: Enchantment Industry",
+  "block.createenchantmentindustry.super_experience_block": "Block of Super Experience",
+  "item.createenchantmentindustry.super_experience_nugget": "Nugget of Super Experience",
+  "block.createenchantmentindustry.experience_lantern": "Experience Lantern",
+  "block.createenchantmentindustry.ender_woven_bag": "Ender Woven Bag",
+  "block.createenchantmentindustry.experience_cake": "Cake o' Enchanting",
+  "item.createenchantmentindustry.experience_cake_base": "Cake Base o' Enchanting",
+  "item.createenchantmentindustry.experience_cake_slice": "Cake Slice o' Enchanting"
 }

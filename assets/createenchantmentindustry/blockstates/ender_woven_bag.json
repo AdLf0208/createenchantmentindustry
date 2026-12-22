@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "createenchantmentindustry:block/ender_woven_bag"
+    },
+    "facing=north,powered=true": {
+      "model": "createenchantmentindustry:block/ender_woven_bag"
+    },
+    "facing=east,powered=false": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "createenchantmentindustry:block/ender_woven_bag",
+      "y": 270
+    },
+    "": {
+      "model": "createenchantmentindustry:block/ender_woven_bag"
+    }
+  }
+}

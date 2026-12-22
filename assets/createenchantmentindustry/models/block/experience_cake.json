@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "createenchantmentindustry:block/experience_cake_side",
+    "up": "createenchantmentindustry:block/experience_cake_side",
+    "down": "createenchantmentindustry:block/experience_cake_side",
+    "north": "createenchantmentindustry:block/experience_cake_side",
+    "south": "createenchantmentindustry:block/experience_cake_side",
+    "west": "createenchantmentindustry:block/experience_cake_side",
+    "east": "createenchantmentindustry:block/experience_cake_side"
+  }
+}
